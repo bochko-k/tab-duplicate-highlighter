@@ -1,0 +1,20 @@
+{
+  "name": "tab-duplicate-highlighter",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Chrome extension for finding and managing duplicate tabs across browser windows.",
+  "license": "MIT",
+  "author": "bochko-k",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/bochko-k/tab-duplicate-highlighter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bochko-k/tab-duplicate-highlighter/issues"
+  },
+  "homepage": "https://github.com/bochko-k/tab-duplicate-highlighter#readme",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

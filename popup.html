@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Дублі вкладок</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="popup-body">
+    <main class="popup-shell">
+      <header class="compact-header">
+        <div>
+          <p class="eyebrow" data-i18n="browserTabsLabel">Вкладки Chrome</p>
+          <h1 data-i18n="popupTitle">Дублі вкладок</h1>
+        </div>
+        <button class="secondary-button" id="refresh-button" type="button" data-i18n="refreshButton">
+          Оновити
+        </button>
+      </header>
+
+      <section class="stat-grid" aria-label="Зведення вкладок" data-i18n-aria-label="summaryAriaLabel">
+        <div class="stat">
+          <span class="stat-value" id="window-count">0</span>
+          <span class="stat-label" data-i18n="windowsLabel">вікон</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="tab-count">0</span>
+          <span class="stat-label" data-i18n="tabsLabel">вкладок</span>
+        </div>
+        <div class="stat accent">
+          <span class="stat-value" id="duplicate-count">0</span>
+          <span class="stat-label" data-i18n="duplicateGroupsLabel">груп дублів</span>
+        </div>
+      </section>
+
+      <p class="status-text" id="popup-status" role="status" aria-live="polite" data-i18n="loadingTabs">Завантаження вкладок...</p>
+
+      <section class="preview-section" aria-labelledby="preview-title">
+        <div class="section-heading">
+          <h2 id="preview-title" data-i18n="duplicateTabsFoundHeading">Знайдені дублікати</h2>
+          <span id="duplicate-tab-count" class="quiet-badge">0 вкладок</span>
+        </div>
+        <div class="duplicate-preview-list" id="duplicate-preview-list"></div>
+      </section>
+
+      <button class="primary-button full-width" id="open-manager-button" type="button" data-i18n="openManagerButton">
+        Відкрити менеджер
+      </button>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

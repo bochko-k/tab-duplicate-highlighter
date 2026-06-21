@@ -1,0 +1,174 @@
+{
+  "actionFailed": {
+    "message": "Action was not completed."
+  },
+  "actionTitle": {
+    "message": "Duplicate tabs"
+  },
+  "activeBadge": {
+    "message": "active"
+  },
+  "allClearStatus": {
+    "message": "All clear: there are no duplicate tabs."
+  },
+  "browserTabsLabel": {
+    "message": "Chrome tabs"
+  },
+  "closeButton": {
+    "message": "Close"
+  },
+  "closeExtrasButton": {
+    "message": "Close extras ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "closeExtrasConfirm": {
+    "message": "Close $COUNT$ extra tabs in this group? Pinned tabs will stay open.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "closeExtrasError": {
+    "message": "Could not close the extra tabs."
+  },
+  "duplicateBadge": {
+    "message": "duplicate"
+  },
+  "duplicateGroupsHeading": {
+    "message": "Duplicate groups"
+  },
+  "duplicateGroupsLabel": {
+    "message": "duplicate groups"
+  },
+  "duplicateGroupsStatus": {
+    "message": "Found $COUNT$ duplicate groups.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateTabsFoundHeading": {
+    "message": "Duplicate tabs found"
+  },
+  "duplicateTabsLabel": {
+    "message": "duplicated tabs"
+  },
+  "extensionDescription": {
+    "message": "Shows open tabs across Chrome windows and highlights duplicates."
+  },
+  "extensionName": {
+    "message": "Tab Duplicate Highlighter"
+  },
+  "extrasClosedStatus": {
+    "message": "Extra duplicates were closed."
+  },
+  "focusButton": {
+    "message": "Focus"
+  },
+  "loadingTabs": {
+    "message": "Loading tabs..."
+  },
+  "managerTitle": {
+    "message": "Tab manager"
+  },
+  "moreGroupsInManager": {
+    "message": "$COUNT$ more groups in the manager.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDuplicateTabsFound": {
+    "message": "No duplicates found."
+  },
+  "noExtrasButton": {
+    "message": "No extras"
+  },
+  "noOpenTabsStatus": {
+    "message": "No open tabs found."
+  },
+  "noOpenWindowsFound": {
+    "message": "No open windows found."
+  },
+  "noSafeTabsInGroup": {
+    "message": "There are no tabs in this group that can be safely closed."
+  },
+  "openManagerButton": {
+    "message": "Open manager"
+  },
+  "pinnedBadge": {
+    "message": "pinned"
+  },
+  "popupTitle": {
+    "message": "Duplicate tabs"
+  },
+  "readTabsError": {
+    "message": "Could not read tabs."
+  },
+  "refreshButton": {
+    "message": "Refresh"
+  },
+  "summaryAriaLabel": {
+    "message": "Tab summary"
+  },
+  "tabActivatedStatus": {
+    "message": "Tab activated."
+  },
+  "tabClosedStatus": {
+    "message": "Tab closed."
+  },
+  "tabCount": {
+    "message": "$COUNT$ tabs",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsLabel": {
+    "message": "tabs"
+  },
+  "tabsInWindowMeta": {
+    "message": "$COUNT$ tabs",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsInWindowMetaFocused": {
+    "message": "$COUNT$ tabs · active",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitledTab": {
+    "message": "Untitled"
+  },
+  "urlUnavailable": {
+    "message": "URL unavailable"
+  },
+  "windowTitle": {
+    "message": "Window $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "windowsAndTabsHeading": {
+    "message": "Windows and tabs"
+  },
+  "windowsLabel": {
+    "message": "windows"
+  }
+}

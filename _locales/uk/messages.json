@@ -1,0 +1,174 @@
+{
+  "actionFailed": {
+    "message": "Дія не виконана."
+  },
+  "actionTitle": {
+    "message": "Дублі вкладок"
+  },
+  "activeBadge": {
+    "message": "активна"
+  },
+  "allClearStatus": {
+    "message": "Усе чисто: однакових вкладок немає."
+  },
+  "browserTabsLabel": {
+    "message": "Вкладки Chrome"
+  },
+  "closeButton": {
+    "message": "Закрити"
+  },
+  "closeExtrasButton": {
+    "message": "Закрити зайві ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "closeExtrasConfirm": {
+    "message": "Закрити $COUNT$ зайві вкладки в цій групі? Закріплені вкладки залишаться відкритими.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "closeExtrasError": {
+    "message": "Не вдалося закрити зайві вкладки."
+  },
+  "duplicateBadge": {
+    "message": "дубль"
+  },
+  "duplicateGroupsHeading": {
+    "message": "Групи дублів"
+  },
+  "duplicateGroupsLabel": {
+    "message": "груп дублів"
+  },
+  "duplicateGroupsStatus": {
+    "message": "Знайдено $COUNT$ груп дублікатів.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateTabsFoundHeading": {
+    "message": "Знайдені дублікати"
+  },
+  "duplicateTabsLabel": {
+    "message": "дубльованих вкладок"
+  },
+  "extensionDescription": {
+    "message": "Показує відкриті вкладки в усіх вікнах Chrome і підсвічує дублікати."
+  },
+  "extensionName": {
+    "message": "Tab Duplicate Highlighter"
+  },
+  "extrasClosedStatus": {
+    "message": "Зайві дублікати закрито."
+  },
+  "focusButton": {
+    "message": "Перейти"
+  },
+  "loadingTabs": {
+    "message": "Завантаження вкладок..."
+  },
+  "managerTitle": {
+    "message": "Менеджер вкладок"
+  },
+  "moreGroupsInManager": {
+    "message": "Ще $COUNT$ груп у менеджері.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noDuplicateTabsFound": {
+    "message": "Дублікатів не знайдено."
+  },
+  "noExtrasButton": {
+    "message": "Немає зайвих"
+  },
+  "noOpenTabsStatus": {
+    "message": "Відкритих вкладок не знайдено."
+  },
+  "noOpenWindowsFound": {
+    "message": "Відкритих вікон не знайдено."
+  },
+  "noSafeTabsInGroup": {
+    "message": "У цій групі немає вкладок, які можна безпечно закрити."
+  },
+  "openManagerButton": {
+    "message": "Відкрити менеджер"
+  },
+  "pinnedBadge": {
+    "message": "закріплена"
+  },
+  "popupTitle": {
+    "message": "Дублі вкладок"
+  },
+  "readTabsError": {
+    "message": "Не вдалося прочитати вкладки."
+  },
+  "refreshButton": {
+    "message": "Оновити"
+  },
+  "summaryAriaLabel": {
+    "message": "Зведення вкладок"
+  },
+  "tabActivatedStatus": {
+    "message": "Вкладку активовано."
+  },
+  "tabClosedStatus": {
+    "message": "Вкладку закрито."
+  },
+  "tabCount": {
+    "message": "$COUNT$ вкладок",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsLabel": {
+    "message": "вкладок"
+  },
+  "tabsInWindowMeta": {
+    "message": "$COUNT$ вкладок",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabsInWindowMetaFocused": {
+    "message": "$COUNT$ вкладок · активне",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitledTab": {
+    "message": "Без назви"
+  },
+  "urlUnavailable": {
+    "message": "URL недоступний"
+  },
+  "windowTitle": {
+    "message": "Вікно $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "windowsAndTabsHeading": {
+    "message": "Вікна і вкладки"
+  },
+  "windowsLabel": {
+    "message": "вікон"
+  }
+}

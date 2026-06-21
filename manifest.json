@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "default_locale": "uk",
+  "name": "__MSG_extensionName__",
+  "version": "0.1.0",
+  "description": "__MSG_extensionDescription__",
+  "permissions": ["tabs"],
+  "action": {
+    "default_title": "__MSG_actionTitle__",
+    "default_popup": "popup.html"
+  }
+}

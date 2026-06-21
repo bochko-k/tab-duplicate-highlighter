@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Менеджер вкладок</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="manager-body">
+    <main class="manager-shell">
+      <header class="manager-header">
+        <div>
+          <p class="eyebrow" data-i18n="browserTabsLabel">Вкладки Chrome</p>
+          <h1 data-i18n="managerTitle">Менеджер вкладок</h1>
+        </div>
+        <div class="header-actions">
+          <button class="secondary-button" id="refresh-button" type="button" data-i18n="refreshButton">Оновити</button>
+        </div>
+      </header>
+
+      <section class="manager-summary" aria-label="Зведення вкладок" data-i18n-aria-label="summaryAriaLabel">
+        <div class="summary-item">
+          <span id="window-count">0</span>
+          <span data-i18n="windowsLabel">вікон</span>
+        </div>
+        <div class="summary-item">
+          <span id="tab-count">0</span>
+          <span data-i18n="tabsLabel">вкладок</span>
+        </div>
+        <div class="summary-item duplicate">
+          <span id="duplicate-group-count">0</span>
+          <span data-i18n="duplicateGroupsLabel">груп дублів</span>
+        </div>
+        <div class="summary-item duplicate">
+          <span id="duplicate-tab-count">0</span>
+          <span data-i18n="duplicateTabsLabel">дубльованих вкладок</span>
+        </div>
+      </section>
+
+      <p class="status-text manager-status" id="manager-status" role="status" aria-live="polite" data-i18n="loadingTabs">
+        Завантаження вкладок...
+      </p>
+
+      <div class="manager-layout">
+        <aside class="duplicate-panel" aria-labelledby="duplicate-groups-title">
+          <div class="section-heading">
+            <h2 id="duplicate-groups-title" data-i18n="duplicateGroupsHeading">Групи дублів</h2>
+          </div>
+          <div class="duplicate-groups" id="duplicate-groups"></div>
+        </aside>
+
+        <section class="windows-panel" aria-labelledby="windows-title">
+          <div class="section-heading">
+            <h2 id="windows-title" data-i18n="windowsAndTabsHeading">Вікна і вкладки</h2>
+          </div>
+          <div class="windows-list" id="windows-list"></div>
+        </section>
+      </div>
+    </main>
+
+    <script type="module" src="manager.js"></script>
+  </body>
+</html>
